@@ -1,0 +1,14 @@
+<main id="workshop" hidden>
+<section class="ws-exhibit" aria-label="实物雕刻展台">
+<div class="ws-identity"><span id="ws-subject"></span><h1 id="ws-name"></h1><p id="ws-brief"></p></div>
+<div class="ws-budget"><strong id="ws-count"></strong><small id="ws-unit"></small></div>
+<div class="ws-stage" id="ws-stage" tabindex="0" aria-label="雕刻实物，可拖动旋转，也可选择石面上的按钮"><div class="ws-orbit"></div><canvas class="ws-lines" aria-hidden="true"></canvas><canvas class="ws-fx" aria-hidden="true"></canvas><div class="ws-marks"></div></div>
+<aside class="ws-paper" aria-label="工坊纸样">
+<div class="ws-paperhead"><b id="ws-paper-title"></b><span id="ws-paper-meta"></span></div>
+<canvas id="ws-diagram" aria-label="石件结构图"></canvas>
+<div class="ws-prints" id="ws-prints"><figure><canvas id="ws-target" aria-label="目标印样"></canvas><figcaption>目标</figcaption></figure><figure><canvas id="ws-actual" aria-label="当前印样"></canvas><figcaption id="ws-actual-cap">实印</figcaption></figure></div>
+<div class="ws-paperfoot" id="ws-paper-note"></div><div id="ws-paper-actions" class="paper-tabs" hidden aria-label="选择要查看的纸样"></div>
+</aside></section>
+<section class="ws-console" aria-label="当前玩法控制"><div class="ws-readout"><span id="ws-meter-name"></span><b id="ws-meter"></b></div><div class="ws-tools"><div id="ws-range-row" hidden><label for="ws-range" id="ws-range-label"></label><input type="range" id="ws-range"><output id="ws-range-value" for="ws-range"></output></div><div id="ws-actions"></div></div></section>
+<div id="ws-result" hidden role="status"><strong id="ws-result-title"></strong><span id="ws-result-detail"></span><button id="ws-again">再试一次</button></div>
+<div class="foot" id="ws-foot"><span id="ws-status" role="status" aria-live="polite"></span></div></main>

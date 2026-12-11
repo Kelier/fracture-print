@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1b1d22"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b65941' d='M2 2h28v28H2z'/%3E%3Cpath fill='%23f4e3c8' d='m5 10 16-6-6 9 10-2-10 16v-9l-8 2z'/%3E%3C/svg%3E"><title>裂相 · 网点雕刻</title>
+<meta name="description" content="在雕刻台上落锤，翻开样册，尝试六种网点雕刻玩法。">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="裂相 · 网点雕刻"><meta property="og:description" content="对照纸样刻出轮廓，布钉止裂，借碎石拓印，转灯寻影，听回声探空腔，或用深浅两印校准浮雕。"><style>/* INLINE_CSS */</style></head><body>
+<div class="shell">
+<header class="bench-head">
+<a class="brand" href="#classic" aria-label="裂相 · 轮廓雕刻"><span class="seal" aria-hidden="true"><i></i></span><strong>裂相</strong></a>
+<span class="head-mode" id="head-mode">轮廓雕刻</span>
+<div class="head-handles"><button id="open-folio" aria-haspopup="dialog" aria-controls="folio"><i class="folio-icon" aria-hidden="true"></i><span>翻样册</span></button><button id="open-drawer" aria-haspopup="dialog" aria-controls="drawer"><i class="drawer-icon" aria-hidden="true"></i><span>抽屉</span></button></div>
+</header>
+<main id="classic-main"><section class="exhibit" aria-label="限步雕刻展台">
+<div class="identity"><span class="catalog" id="catalog"></span><h1 id="name">削冠</h1><div class="latin" id="latin" lang="en">Nefertiti</div><p class="commission" id="commission">照着纸样削去冠缘，留下完整的脸。</p></div>
+<div class="trial"><button id="models" aria-haspopup="dialog" title="翻阅八关纸样"><span id="level">第 01 / 08 关</span><i aria-hidden="true">⌄</i></button><strong id="moves">08</strong><small>剩余敲击</small></div>
+<div class="stage" id="stage" tabindex="0" role="application" aria-label="点击敲击或拖动旋转。键盘方向键移动落点，回车敲击，按住 Shift 和方向键旋转。"><div class="halo" aria-hidden="true"></div><div class="plinth" aria-hidden="true"></div><canvas id="overlay" aria-hidden="true"></canvas><canvas id="effects" aria-hidden="true"></canvas><span id="probe" aria-hidden="true"></span><span id="reticle" aria-hidden="true"></span><div id="burst-label" class="burst-label" aria-hidden="true"></div></div>
+<aside class="proof" aria-label="目标轮廓与当前实印"><div class="proof-head"><b>轮廓校样</b><span id="matrix"></span></div>
+<div class="prints"><figure><canvas id="target-print" role="img" aria-label="目标轮廓印样"></canvas><figcaption>目标纸样</figcaption></figure><figure><canvas id="actual-print" role="img" aria-label="当前印样，橙色待敲，蓝色误敲"></canvas><figcaption>当前实印</figcaption></figure></div>
+<div class="plate-notes"><div class="progress"><div><label id="score-label">吻合度</label><b><span id="percent">0</span><small>%</small> <i id="target"></i></b></div><div class="track" id="score-track" role="meter" aria-labelledby="score-label" aria-valuemin="0" aria-valuemax="100"><span id="fill"></span></div><small id="views"></small></div>
+<div class="proof-options"><details id="proof-fold"><summary>套版<span aria-hidden="true">⌄</span></summary><div class="fold-content"><div class="legend"><span>待敲 <b id="extra">0</b></span><span>误敲 <b id="lost">0</b></span></div><button id="align" aria-pressed="true">隐藏套版</button></div></details><button id="view" hidden>切换印面</button></div></div></aside>
+</section>
+<section class="bench-rail" aria-label="凿具与操作提示"><div class="tool-picker" id="tool-picker">
+<button class="rack-handle" id="rack-handle" aria-expanded="false" aria-controls="chisel-rack"><i class="tool-image" data-tool="across" aria-hidden="true"></i><span><small>换凿</small><b id="held-tool">横裂</b></span><i class="notch" aria-hidden="true"></i></button>
+<div class="chisel-rack" id="chisel-rack" hidden><button id="across" aria-pressed="true"><i class="tool-image" data-tool="across" aria-hidden="true"></i>横裂</button><button id="along" aria-pressed="false"><i class="tool-image" data-tool="along" aria-hidden="true"></i>纵裂</button><button id="fine" aria-pressed="false"><i class="tool-image" data-tool="fine" aria-hidden="true"></i>点凿</button></div></div>
+<span id="status" class="rail-note" role="status" aria-live="polite"></span></section></main>
+<!-- WORKSHOP --></div>
+<dialog id="folio" aria-labelledby="folio-name"><div class="book">
+<figure class="folio-leaf"><h2 id="folio-name">玩法样册</h2><canvas id="folio-print" width="260" height="240" aria-hidden="true"></canvas><figcaption><b id="folio-preview-name">轮廓雕刻</b><p id="folio-preview-note"></p></figcaption></figure>
+<div class="index-leaf"><button class="paper-close" id="close-folio" aria-label="合上样册">×</button><nav class="mode-nav" aria-label="切换玩法">
+<button data-mode="classic" aria-pressed="true">轮廓雕刻</button><button data-mode="pins" aria-pressed="false">止裂钉</button><button data-mode="stamp" aria-pressed="false">借石成画</button><button data-mode="shadow" aria-pressed="false">影中藏物</button><button data-mode="echo" aria-pressed="false">听石</button><button data-mode="ink" aria-pressed="false">深浅两印</button></nav></div></div></dialog>
+<dialog id="drawer" aria-labelledby="drawer-name"><div class="drawer-lining"><div class="drawer-head"><h2 id="drawer-name">台边抽屉</h2><button class="paper-close" id="close-drawer" aria-label="合上抽屉">×</button></div><div class="drawer-list"><button id="help">玩法说明</button><button id="sound" aria-pressed="true">音效开</button><button id="ws-home" hidden>回正视角</button><button id="retry">本关重来</button><button id="ws-retry" hidden>重新开题</button><button id="credits">模型与引擎</button></div></div></dialog>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-inner"><div class="mod-head"><span id="mod-tag"></span><button id="close" aria-label="关闭">×</button></div><h2 id="modal-title"></h2><div id="mod-content"></div><div id="mod-actions"></div></div></dialog>
+<script>/* INLINE_JS */</script></body></html>
